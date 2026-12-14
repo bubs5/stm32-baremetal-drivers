@@ -7,3 +7,4 @@ Release/
 *.map
 *.list
 .metadata/
+docs/*.pdf
